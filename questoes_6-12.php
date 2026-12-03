@@ -36,3 +36,9 @@ $quantidade_rei_reg = preg_match_all("/\brei\b/ui", $livro);
 
 print("12. Usando substr_count: $quantidade_rei_substr. Usando preg_match_all: $quantidade_rei_reg\n\n");
 
+//14-
+$livro_limpo = str_replace(["\n", "\t", ";", ",", "!", "?"], " ", $livro);
+$livro_explodido = explode(" ", $livro_limpo);
+
+$maior_palavra = "";
+
