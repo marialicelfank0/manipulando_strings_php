@@ -1,3 +1,4 @@
+
 <?php
 
 $livro = file_get_contents("https://raw.githubusercontent.com/jeffersonchaves/txtbooks/refs/heads/master/alice_pt_br.txt");
@@ -37,6 +38,7 @@ $quantidade_rei_reg = preg_match_all("/\brei\b/ui", $livro);
 print("12. Usando substr_count: $quantidade_rei_substr. Usando preg_match_all: $quantidade_rei_reg\n\n");
 
 //13-
+
 $chapeleiro = substr_count($livro, "Chapeleiro");
 print("13. \"Chapeleiro\" aparece $chapeleiro vezes \n\n");
 
@@ -61,7 +63,12 @@ print(" \"Grifo\" aparece $grifo vezes \n\n");
 $tartaruga = substr_count($livro, "Tartaruga");
 print("\"Tartaruga\" aparece $tartaruga vezes \n\n");
 
-// professor, aqui tem o mesmo problema de antes, peguei a ideia das outra questoes, mas não sei se vai rodar ou se não algum erro.
+$personagens = [$Chapeleiro, $Coelho, $Gato, $Lagarta, $Duquesa, $Lebre, $Grifo, $Tartaruga];
+arsort($personagens);
+print("O personagem que mais aparece é $personagens")
+
+// professor, aqui tem o mesmo problema de antes, peguei a ideia das outra questoes, mas não sei se vai rodar ou se não e se tem algum erro.
+// e não entendi direito como usa o str_pad, number_format e o arsort, por isso não consegui e sem testar fica dificil saber.
 
 //14-
 $livro_limpo = str_replace(["\n", "\t", ";", ",", "!", "?"], " ", $livro);
