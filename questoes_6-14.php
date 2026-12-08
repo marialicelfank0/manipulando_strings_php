@@ -36,6 +36,32 @@ $quantidade_rei_reg = preg_match_all("/\brei\b/ui", $livro);
 
 print("12. Usando substr_count: $quantidade_rei_substr. Usando preg_match_all: $quantidade_rei_reg\n\n");
 
+//13-
+$chapeleiro = substr_count($livro, "Chapeleiro");
+print("13. \"Chapeleiro\" aparece $chapeleiro vezes \n\n");
+
+$coelho = substr_count($livro, "Coelho");
+print(" \"Coelho\" aparece $coelho vezes \n\n");
+
+$gato = substr_count($livro, "Gato");
+print(" \"Gato\" aparece $gato vezes \n\n");
+
+$lagarta = substr_count($livro, "Lagarta");
+print(" \"Lagarta\" aparece $lagarta vezes \n\n");
+
+$duquesa = substr_count($livro, "Duquesa");
+print(" \"Duquesa\" aparece $duquesa vezes \n\n");
+
+$lebre = substr_count($livro, "Lebre");
+print("\"Lebre\" aparece $lebre vezes \n\n");
+
+$grifo = substr_count($livro, "Grifo");
+print(" \"Grifo\" aparece $grifo vezes \n\n");
+
+$tartaruga = substr_count($livro, "Tartaruga");
+print("\"Tartaruga\" aparece $tartaruga vezes \n\n");
+
+// professor, aqui tem o mesmo problema de antes, peguei a ideia das outra questoes, mas não sei se vai rodar ou se não algum erro.
 
 //14-
 $livro_limpo = str_replace(["\n", "\t", ";", ",", "!", "?"], " ", $livro);
